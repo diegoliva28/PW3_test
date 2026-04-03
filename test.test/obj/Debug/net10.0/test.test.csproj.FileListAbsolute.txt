@@ -1,0 +1,14 @@
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\test.test.exe
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\test.test.deps.json
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\test.test.runtimeconfig.json
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\test.test.dll
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\test.test.pdb
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.AssemblyInfoInputs.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.AssemblyInfo.cs
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.csproj.CoreCompileInputs.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.dll
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\refint\test.test.dll
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.pdb
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\test.test.genruntimeconfig.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\ref\test.test.dll

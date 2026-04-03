@@ -1,0 +1,14 @@
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\tarea.exe
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.AssemblyInfoInputs.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.AssemblyInfo.cs
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.csproj.CoreCompileInputs.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.dll
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\refint\tarea.dll
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.pdb
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\tarea.deps.json
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\tarea.runtimeconfig.json
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\tarea.dll
+C:\Users\essim\source\repos\test.test\test.test\bin\Debug\net10.0\tarea.pdb
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\tarea.genruntimeconfig.cache
+C:\Users\essim\source\repos\test.test\test.test\obj\Debug\net10.0\ref\tarea.dll
